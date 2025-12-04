@@ -111,6 +111,11 @@ img {
   cursor: pointer;
 }
 
+.tel {
+  color: #fff;
+  text-decoration: none;
+}
+
 .contact-button:hover {
   background-color: #0c3d54;
 }
